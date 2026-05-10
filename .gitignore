@@ -1,0 +1,34 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+
+# Java/Maven
+target/
+*.class
+.mvn/
+.factorypath
+.project
+.settings/
+.classpath
+
+# Databases
+*.sqlite
+*.sqlite-journal
+*.db
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Postman
+.postman/
+
+# OS
+Thumbs.db
+desktop.ini
